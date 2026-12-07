@@ -1,0 +1,86 @@
+[     0] START     쿼터킬러 | recovery | 33 messages | simulated telemetry
+[     1] TX        EMERGENCY #1   seq=1 encrypted=1
+[     1] TX        EMERGENCY #2   seq=2 encrypted=1
+[     1] TX        EMERGENCY #3   seq=3 encrypted=1
+[     1] TX        EMERGENCY #4   seq=4 encrypted=1
+[     1] TX        EMERGENCY #5   seq=5 encrypted=1
+[     1] TX        EMERGENCY #6   seq=6 encrypted=1
+[     1] TX        EMERGENCY #7   seq=7 encrypted=1
+[     1] TX        EMERGENCY #8   seq=8 encrypted=1
+[     1] FULL      EMERGENCY #9   seq=9 encrypted=1
+[     1] FULL      EMERGENCY #10  seq=10 encrypted=1
+[     1] TX        SYSTEM    #11  seq=1 encrypted=1
+[     1] TX        SYSTEM    #12  seq=2 encrypted=1
+[     1] TX        SYSTEM    #13  seq=3 encrypted=1
+[     1] TX        NORMAL    #14  seq=1 encrypted=1
+[     1] TX        NORMAL    #15  seq=2 encrypted=1
+[     1] TX        NORMAL    #16  seq=3 encrypted=1
+[     1] TX        NORMAL    #17  seq=4 encrypted=1
+[     1] TX        NORMAL    #18  seq=5 encrypted=1
+[     1] TX        NORMAL    #19  seq=6 encrypted=1
+[     1] TX        NORMAL    #20  seq=7 encrypted=1
+[     1] TX        NORMAL    #21  seq=8 encrypted=1
+[     1] TX        NORMAL    #22  seq=9 encrypted=1
+[     1] TX        NORMAL    #23  seq=10 encrypted=1
+[     1] TX        NORMAL    #24  seq=11 encrypted=1
+[     1] TX        NORMAL    #25  seq=12 encrypted=1
+[     1] TX        NORMAL    #26  seq=13 encrypted=1
+[     1] TX        NORMAL    #27  seq=14 encrypted=1
+[     1] TX        NORMAL    #28  seq=15 encrypted=1
+[     1] TX        NORMAL    #29  seq=16 encrypted=1
+[     1] FULL      NORMAL    #30  seq=17 encrypted=1
+[     1] FULL      NORMAL    #31  seq=18 encrypted=1
+[     1] FULL      NORMAL    #32  seq=19 encrypted=1
+[     1] FULL      NORMAL    #33  seq=20 encrypted=1
+[     1] RX        EMERGENCY #1   seq=1 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #2   seq=2 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #3   seq=3 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #4   seq=4 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #5   seq=5 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #6   seq=6 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #7   seq=7 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #8   seq=8 retries=0 ALERT: oxygen pressure low
+[     1] RX        SYSTEM    #11  seq=1 retries=0 SYSTEM: software heartbeat
+[     1] RX        SYSTEM    #12  seq=2 retries=0 SYSTEM: software heartbeat
+[     1] RX        SYSTEM    #13  seq=3 retries=0 SYSTEM: software heartbeat
+[     1] RX        NORMAL    #14  seq=1 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #15  seq=2 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #16  seq=3 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #17  seq=4 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #18  seq=5 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #19  seq=6 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #20  seq=7 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #21  seq=8 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #22  seq=9 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #23  seq=10 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #24  seq=11 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #25  seq=12 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #26  seq=13 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #27  seq=14 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #28  seq=15 retries=0 Telemetry: battery 87%
+[     1] RX        NORMAL    #29  seq=16 retries=0 Telemetry: battery 87%
+[    11] RX        EMERGENCY #9   seq=9 retries=1 ALERT: oxygen pressure low
+[    11] RETRY_OK  EMERGENCY #9   seq=9 attempt=1
+[    11] RX        EMERGENCY #10  seq=10 retries=1 ALERT: oxygen pressure low
+[    11] RETRY_OK  EMERGENCY #10  seq=10 attempt=1
+[    11] RX        NORMAL    #30  seq=17 retries=1 Telemetry: battery 87%
+[    11] RETRY_OK  NORMAL    #30  seq=17 attempt=1
+[    11] RX        NORMAL    #31  seq=18 retries=1 Telemetry: battery 87%
+[    11] RETRY_OK  NORMAL    #31  seq=18 attempt=1
+[    11] RX        NORMAL    #32  seq=19 retries=1 Telemetry: battery 87%
+[    11] RETRY_OK  NORMAL    #32  seq=19 attempt=1
+[    11] RX        NORMAL    #33  seq=20 retries=1 Telemetry: battery 87%
+[    11] RETRY_OK  NORMAL    #33  seq=20 attempt=1
+[    31] QUEUE     EMERGENCY in=10 out=10 failed=2 peak=8 avg_wait=0.0 ticks
+[    31] QUEUE     SYSTEM in=3 out=3 failed=0 peak=3 avg_wait=0.0 ticks
+[    31] QUEUE     NORMAL in=20 out=20 failed=4 peak=16 avg_wait=0.0 ticks
+[    31] SUMMARY   scenario=recovery created=33 received=33
+[    31] RETRY_SUM initial_full=6 pending=0 attempts=6 recovered=6 exhausted=0 overflow=0
+[    31] CHECK     Every message accounted for: PASS
+[    31] CHECK     Queue counts consistent: PASS
+[    31] CHECK     Original ID, sequence, timestamp and ciphertext preserved; no duplicate RX: PASS
+[    31] CHECK     Decrypted payload matches original: PASS
+[    31] CHECK     Emergency Sender priority highest among Senders: PASS
+[    31] CHECK     Retry results match the scenario: PASS
+[    31] CHECK     No log lines lost: PASS
+[    31] END       RESULT: PASS

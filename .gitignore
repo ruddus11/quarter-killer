@@ -1,0 +1,5 @@
+build/
+쿼터킬러
+.DS_Store
+node_modules/
+_to_delete/

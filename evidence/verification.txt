@@ -1,0 +1,7 @@
+Environment: Linux x86-64, gcc, FreeRTOS POSIX port. Build flags: -Wall -Wextra, 0 warnings.
+make test (unit + FIFO + concurrency tests, then 5 scenarios): all pass, exit code 0.
+Unit/FIFO/concurrency binary: 124 checks, 0 failed (see unit_tests.txt). 30 repeated runs: 30/30 pass.
+Scenarios (normal, fifo, recovery, overload, late_emergency): 10 repeated runs each: 10/10 pass.
+Raw logs are in <scenario>.txt; PNGs are excerpts rendered from those same logs.
+Counts: normal 12/12 received; fifo 12/12; recovery 33/33 (6 recovered); overload 29 received + 14 exhausted + 2 overflow = 45; late_emergency 43 received + 2 overflow = 45 (16 recovered).
+Not verified here: macOS/clang (the original author's platform), real hardware.

@@ -1,0 +1,137 @@
+XOR module
+  [PASS] encrypt sets the encrypted flag
+  [PASS] known answer: first byte == 'H' ^ key
+  [PASS] ciphertext differs from plaintext
+  [PASS] second encrypt is a no-op (no double XOR)
+  [PASS] decrypt of plaintext is a no-op
+  [PASS] encrypt then decrypt restores plaintext
+  [PASS] all 256 byte values round-trip (64-byte payloads)
+  [PASS] bytes beyond payload_len untouched
+  [PASS] header fields untouched
+  [PASS] zero-length payload encrypts without touching data
+  [PASS] known-plaintext recovers the key (XOR is not secure)
+  [PASS] repeated plaintext produces repeated ciphertext (pattern leak)
+  [PASS] NULL message pointer is ignored
+  [PASS] oversize payload_len is rejected, flag unchanged
+Queue state and parameter validation
+  [PASS] send before init -> NOT_INIT
+  [PASS] receive before init -> NOT_INIT
+  [PASS] status before init -> NOT_INIT
+  [PASS] set callback before init -> NOT_INIT
+  [PASS] try_receive_type before init -> NOT_INIT
+  [PASS] invalid mode 2 -> PARAM
+  [PASS] invalid mode -1 -> PARAM
+  [PASS] invalid mode 99 -> PARAM
+  [PASS] invalid-mode init leaves queue uninitialised
+  [PASS] init PRIORITY -> OK
+  [PASS] double init -> NOT_INIT
+  [PASS] invalid mode while running -> PARAM, state kept
+  [PASS] status reports PRIORITY mode
+  [PASS] per-type capacities 8 / 8 / 16
+  [PASS] msg_init NULL msg -> PARAM
+  [PASS] msg_init type == COUNT -> PARAM
+  [PASS] msg_init negative type -> PARAM
+  [PASS] msg_init NULL payload with len>0 -> PARAM
+  [PASS] msg_init len > max -> PARAM
+  [PASS] msg_init empty payload with NULL -> OK
+  [PASS] msg_init sets priority from type
+  [PASS] send NULL -> PARAM
+  [PASS] send oversize payload_len -> PARAM
+  [PASS] send invalid type -> PARAM
+  [PASS] receive NULL -> PARAM
+  [PASS] status NULL -> PARAM
+  [PASS] try_receive_type invalid type -> PARAM
+  [PASS] try_receive_type NULL -> PARAM
+  [PASS] receive on empty queue, timeout 0 -> EMPTY
+  [PASS] after deinit (and double deinit) -> NOT_INIT
+  [PASS] re-init after deinit with the other mode -> OK
+  [PASS] status reports SINGLE_FIFO mode
+PRIORITY mode
+  [PASS] send mixed-order message
+  [PASS] send mixed-order message
+  [PASS] send mixed-order message
+  [PASS] send mixed-order message
+  [PASS] send mixed-order message
+  [PASS] send mixed-order message
+  [PASS] send mixed-order message
+  [PASS] dequeue order is Emergency, then System, then Normal
+  [PASS] FIFO order preserved within each type
+  [PASS] drained -> EMPTY
+  [PASS] emergency queue full after 8 -> FULL
+  [PASS] full callback called once with the failed message
+  [PASS] normal queue still accepts while emergency is full
+  [PASS] system queue still accepts while emergency is full
+  [PASS] callback unregistered with NULL
+  [PASS] status readable
+  [PASS] emergency stats: sent, failed, length, peak
+  [PASS] other types unaffected by emergency overflow
+  [PASS] try_receive_type(NORMAL) returns the normal message
+  [PASS] try_receive_type on empty type -> EMPTY
+  [PASS] other queues untouched by try_receive_type
+  [PASS] receive count matches queue contents exactly (9 left)
+  [PASS] receive timeout 20 ticks waits then returns EMPTY
+  [PASS] message IDs are unique
+  [PASS] per-type seq increments by one
+  [PASS] stats cleared by re-init
+  [PASS] ID and seq counters restart after re-init
+SINGLE_FIFO mode
+  [PASS] status mode is SINGLE_FIFO
+  [PASS] length is the shared queue length for every type
+  [PASS] capacity is 32 for every type
+  [PASS] receive order equals arrival order (no priority reordering)
+  [PASS] drained -> EMPTY
+  [PASS] older Normal is received before newer Emergency
+  [PASS] 32 Normal messages fit (Normal can use the whole shared queue)
+  [PASS] 33rd message (Emergency) is rejected: no reserved space for Emergency
+  [PASS] full callback called with the Emergency message
+  [PASS] failure counted against the rejected type
+  [PASS] peak length reaches 32
+  [PASS] try_receive_type(EMERGENCY) does not skip past Normal head
+  [PASS] queue untouched by the failed targeted receive
+  [PASS] try_receive_type(NORMAL) takes the Normal head
+  [PASS] remaining 31 received, then EMPTY (counts consistent)
+  [PASS] max wait recorded in FIFO mode
+Blocking send wake-up
+  [PASS] sender blocked on a full queue completes once a slot is freed
+  [PASS] no extra or missing message after the wake-up
+Concurrent ID assignment
+  [PASS] 800 IDs stamped by 4 tasks at once are unique and gap-free
+Concurrency: PRIORITY mode (3 producers, 2 consumers, 1200 messages)
+  [PASS] every blocking send succeeded (no producer-side loss)
+  [PASS] consumers received exactly the number of messages sent
+  [PASS] no duplicate delivery
+  [PASS] every ID 1..N delivered (no lost message)
+  [PASS] payload intact after concurrent XOR + decrypt
+  [PASS] per-type sequence never goes backwards for a consumer
+  [PASS] queue statistics match: in == out == N
+  [PASS] queue empty at the end
+Concurrency: SINGLE_FIFO mode (3 producers, 2 consumers, 1200 messages)
+  [PASS] every blocking send succeeded (no producer-side loss)
+  [PASS] consumers received exactly the number of messages sent
+  [PASS] no duplicate delivery
+  [PASS] every ID 1..N delivered (no lost message)
+  [PASS] payload intact after concurrent XOR + decrypt
+  [PASS] per-type sequence never goes backwards for a consumer
+  [PASS] queue statistics match: in == out == N
+  [PASS] queue empty at the end
+Concurrency: PRIORITY mode, mixed receive/try_receive_type (3 producers, 2 consumers, 1200 messages)
+  [PASS] every blocking send succeeded (no producer-side loss)
+  [PASS] consumers received exactly the number of messages sent
+  [PASS] no duplicate delivery
+  [PASS] every ID 1..N delivered (no lost message)
+  [PASS] payload intact after concurrent XOR + decrypt
+  [PASS] per-type sequence never goes backwards for a consumer
+  [PASS] queue statistics match: in == out == N
+  [PASS] queue empty at the end
+Concurrency: SINGLE_FIFO mode, mixed receive/try_receive_type (3 producers, 2 consumers, 1200 messages)
+  [PASS] every blocking send succeeded (no producer-side loss)
+  [PASS] consumers received exactly the number of messages sent
+  [PASS] no duplicate delivery
+  [PASS] every ID 1..N delivered (no lost message)
+  [PASS] payload intact after concurrent XOR + decrypt
+  [PASS] per-type sequence never goes backwards for a consumer
+  [PASS] queue statistics match: in == out == N
+  [PASS] queue empty at the end
+
+124 checks, 0 failed
+RESULT: PASS

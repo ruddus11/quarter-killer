@@ -1,0 +1,39 @@
+[     0] START     쿼터킬러 | normal | 12 messages | simulated telemetry
+[     1] TX        NORMAL    #1   seq=1 encrypted=1
+[    11] TX        NORMAL    #2   seq=2 encrypted=1
+[    21] TX        SYSTEM    #3   seq=1 encrypted=1
+[    21] TX        NORMAL    #4   seq=3 encrypted=1
+[    31] TX        SYSTEM    #5   seq=2 encrypted=1
+[    31] TX        NORMAL    #6   seq=4 encrypted=1
+[    41] TX        EMERGENCY #7   seq=1 encrypted=1
+[    41] TX        SYSTEM    #8   seq=3 encrypted=1
+[    41] TX        NORMAL    #9   seq=5 encrypted=1
+[    51] TX        EMERGENCY #10  seq=2 encrypted=1
+[    51] TX        NORMAL    #11  seq=6 encrypted=1
+[    61] TX        EMERGENCY #12  seq=3 encrypted=1
+[    71] RX        EMERGENCY #7   seq=1 retries=0 ALERT: oxygen pressure low
+[    91] RX        EMERGENCY #10  seq=2 retries=0 ALERT: oxygen pressure low
+[   111] RX        EMERGENCY #12  seq=3 retries=0 ALERT: oxygen pressure low
+[   131] RX        SYSTEM    #3   seq=1 retries=0 SYSTEM: software heartbeat
+[   151] RX        SYSTEM    #5   seq=2 retries=0 SYSTEM: software heartbeat
+[   171] RX        SYSTEM    #8   seq=3 retries=0 SYSTEM: software heartbeat
+[   191] RX        NORMAL    #1   seq=1 retries=0 Telemetry: battery 87%
+[   211] RX        NORMAL    #2   seq=2 retries=0 Telemetry: battery 87%
+[   231] RX        NORMAL    #4   seq=3 retries=0 Telemetry: battery 87%
+[   251] RX        NORMAL    #6   seq=4 retries=0 Telemetry: battery 87%
+[   271] RX        NORMAL    #9   seq=5 retries=0 Telemetry: battery 87%
+[   291] RX        NORMAL    #11  seq=6 retries=0 Telemetry: battery 87%
+[   331] QUEUE     EMERGENCY in=3 out=3 failed=0 peak=3 avg_wait=40.0 ticks
+[   331] QUEUE     SYSTEM in=3 out=3 failed=0 peak=3 avg_wait=120.0 ticks
+[   331] QUEUE     NORMAL in=6 out=6 failed=0 peak=6 avg_wait=215.0 ticks
+[   331] SUMMARY   scenario=normal created=12 received=12
+[   331] RETRY_SUM initial_full=0 pending=0 attempts=0 recovered=0 exhausted=0 overflow=0
+[   331] CHECK     Every message accounted for: PASS
+[   331] CHECK     Queue counts consistent: PASS
+[   331] CHECK     Original ID, sequence, timestamp and ciphertext preserved; no duplicate RX: PASS
+[   331] CHECK     Decrypted payload matches original: PASS
+[   331] CHECK     Emergency Sender priority highest among Senders: PASS
+[   331] CHECK     Retry results match the scenario: PASS
+[   331] CHECK     Dequeue order Emergency > System > Normal; FIFO within each type: PASS
+[   331] CHECK     No log lines lost: PASS
+[   331] END       RESULT: PASS

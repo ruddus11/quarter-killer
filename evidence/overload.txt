@@ -1,0 +1,135 @@
+[     0] START     쿼터킬러 | overload | 45 messages | simulated telemetry
+[     1] TX        EMERGENCY #1   seq=1 encrypted=1
+[     1] TX        EMERGENCY #2   seq=2 encrypted=1
+[     1] TX        EMERGENCY #3   seq=3 encrypted=1
+[     1] TX        EMERGENCY #4   seq=4 encrypted=1
+[     1] TX        EMERGENCY #5   seq=5 encrypted=1
+[     1] TX        EMERGENCY #6   seq=6 encrypted=1
+[     1] TX        EMERGENCY #7   seq=7 encrypted=1
+[     1] TX        EMERGENCY #8   seq=8 encrypted=1
+[     1] FULL      EMERGENCY #9   seq=9 encrypted=1
+[     1] FULL      EMERGENCY #10  seq=10 encrypted=1
+[     1] TX        SYSTEM    #11  seq=1 encrypted=1
+[     1] TX        SYSTEM    #12  seq=2 encrypted=1
+[     1] TX        SYSTEM    #13  seq=3 encrypted=1
+[     1] TX        NORMAL    #14  seq=1 encrypted=1
+[     1] TX        NORMAL    #15  seq=2 encrypted=1
+[     1] TX        NORMAL    #16  seq=3 encrypted=1
+[     1] TX        NORMAL    #17  seq=4 encrypted=1
+[     1] TX        NORMAL    #18  seq=5 encrypted=1
+[     1] TX        NORMAL    #19  seq=6 encrypted=1
+[     1] TX        NORMAL    #20  seq=7 encrypted=1
+[     1] TX        NORMAL    #21  seq=8 encrypted=1
+[     1] TX        NORMAL    #22  seq=9 encrypted=1
+[     1] TX        NORMAL    #23  seq=10 encrypted=1
+[     1] TX        NORMAL    #24  seq=11 encrypted=1
+[     1] TX        NORMAL    #25  seq=12 encrypted=1
+[     1] TX        NORMAL    #26  seq=13 encrypted=1
+[     1] TX        NORMAL    #27  seq=14 encrypted=1
+[     1] TX        NORMAL    #28  seq=15 encrypted=1
+[     1] TX        NORMAL    #29  seq=16 encrypted=1
+[     1] FULL      NORMAL    #30  seq=17 encrypted=1
+[     1] FULL      NORMAL    #31  seq=18 encrypted=1
+[     1] FULL      NORMAL    #32  seq=19 encrypted=1
+[     1] FULL      NORMAL    #33  seq=20 encrypted=1
+[     1] FULL      NORMAL    #34  seq=21 encrypted=1
+[     1] FULL      NORMAL    #35  seq=22 encrypted=1
+[     1] FULL      NORMAL    #36  seq=23 encrypted=1
+[     1] FULL      NORMAL    #37  seq=24 encrypted=1
+[     1] FULL      NORMAL    #38  seq=25 encrypted=1
+[     1] FULL      NORMAL    #39  seq=26 encrypted=1
+[     1] FULL      NORMAL    #40  seq=27 encrypted=1
+[     1] FULL      NORMAL    #41  seq=28 encrypted=1
+[     1] FULL      NORMAL    #42  seq=29 encrypted=1
+[     1] FULL      NORMAL    #43  seq=30 encrypted=1
+[     1] OVERFLOW  NORMAL    #44  No retry slot available for this message type
+[     1] FULL      NORMAL    #44  seq=31 encrypted=1
+[     1] OVERFLOW  NORMAL    #45  No retry slot available for this message type
+[     1] FULL      NORMAL    #45  seq=32 encrypted=1
+[     1] RX        EMERGENCY #1   seq=1 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #2   seq=2 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #3   seq=3 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #4   seq=4 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #5   seq=5 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #6   seq=6 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #7   seq=7 retries=0 ALERT: oxygen pressure low
+[     1] RX        EMERGENCY #8   seq=8 retries=0 ALERT: oxygen pressure low
+[    11] RETRY_OK  EMERGENCY #9   seq=9 attempt=1
+[    11] RETRY_OK  EMERGENCY #10  seq=10 attempt=1
+[    11] RETRY_FULL NORMAL    #30  seq=17 attempt=1
+[    11] RETRY_FULL NORMAL    #31  seq=18 attempt=1
+[    11] RETRY_FULL NORMAL    #32  seq=19 attempt=1
+[    11] RETRY_FULL NORMAL    #33  seq=20 attempt=1
+[    11] RETRY_FULL NORMAL    #34  seq=21 attempt=1
+[    11] RETRY_FULL NORMAL    #35  seq=22 attempt=1
+[    11] RETRY_FULL NORMAL    #36  seq=23 attempt=1
+[    11] RETRY_FULL NORMAL    #37  seq=24 attempt=1
+[    11] RETRY_FULL NORMAL    #38  seq=25 attempt=1
+[    11] RETRY_FULL NORMAL    #39  seq=26 attempt=1
+[    11] RETRY_FULL NORMAL    #40  seq=27 attempt=1
+[    11] RETRY_FULL NORMAL    #41  seq=28 attempt=1
+[    11] RETRY_FULL NORMAL    #42  seq=29 attempt=1
+[    11] RETRY_FULL NORMAL    #43  seq=30 attempt=1
+[    12] RX        EMERGENCY #9   seq=9 retries=1 ALERT: oxygen pressure low
+[    12] RX        EMERGENCY #10  seq=10 retries=1 ALERT: oxygen pressure low
+[    31] RETRY_FULL NORMAL    #30  seq=17 attempt=2
+[    31] RETRY_FULL NORMAL    #31  seq=18 attempt=2
+[    31] RETRY_FULL NORMAL    #32  seq=19 attempt=2
+[    31] RETRY_FULL NORMAL    #33  seq=20 attempt=2
+[    31] RETRY_FULL NORMAL    #34  seq=21 attempt=2
+[    31] RETRY_FULL NORMAL    #35  seq=22 attempt=2
+[    31] RETRY_FULL NORMAL    #36  seq=23 attempt=2
+[    31] RETRY_FULL NORMAL    #37  seq=24 attempt=2
+[    31] RETRY_FULL NORMAL    #38  seq=25 attempt=2
+[    31] RETRY_FULL NORMAL    #39  seq=26 attempt=2
+[    31] RETRY_FULL NORMAL    #40  seq=27 attempt=2
+[    31] RETRY_FULL NORMAL    #41  seq=28 attempt=2
+[    31] RETRY_FULL NORMAL    #42  seq=29 attempt=2
+[    31] RETRY_FULL NORMAL    #43  seq=30 attempt=2
+[    71] EXHAUSTED NORMAL    #30  seq=17 attempt=3
+[    71] EXHAUSTED NORMAL    #31  seq=18 attempt=3
+[    71] EXHAUSTED NORMAL    #32  seq=19 attempt=3
+[    71] EXHAUSTED NORMAL    #33  seq=20 attempt=3
+[    71] EXHAUSTED NORMAL    #34  seq=21 attempt=3
+[    71] EXHAUSTED NORMAL    #35  seq=22 attempt=3
+[    71] EXHAUSTED NORMAL    #36  seq=23 attempt=3
+[    71] EXHAUSTED NORMAL    #37  seq=24 attempt=3
+[    71] EXHAUSTED NORMAL    #38  seq=25 attempt=3
+[    71] EXHAUSTED NORMAL    #39  seq=26 attempt=3
+[    71] EXHAUSTED NORMAL    #40  seq=27 attempt=3
+[    71] EXHAUSTED NORMAL    #41  seq=28 attempt=3
+[    71] EXHAUSTED NORMAL    #42  seq=29 attempt=3
+[    71] EXHAUSTED NORMAL    #43  seq=30 attempt=3
+[    72] RX        SYSTEM    #11  seq=1 retries=0 SYSTEM: software heartbeat
+[    72] RX        SYSTEM    #12  seq=2 retries=0 SYSTEM: software heartbeat
+[    72] RX        SYSTEM    #13  seq=3 retries=0 SYSTEM: software heartbeat
+[    72] RX        NORMAL    #14  seq=1 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #15  seq=2 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #16  seq=3 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #17  seq=4 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #18  seq=5 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #19  seq=6 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #20  seq=7 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #21  seq=8 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #22  seq=9 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #23  seq=10 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #24  seq=11 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #25  seq=12 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #26  seq=13 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #27  seq=14 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #28  seq=15 retries=0 Telemetry: battery 87%
+[    72] RX        NORMAL    #29  seq=16 retries=0 Telemetry: battery 87%
+[    92] QUEUE     EMERGENCY in=10 out=10 failed=2 peak=8 avg_wait=0.2 ticks
+[    92] QUEUE     SYSTEM in=3 out=3 failed=0 peak=3 avg_wait=71.0 ticks
+[    92] QUEUE     NORMAL in=16 out=16 failed=58 peak=16 avg_wait=71.0 ticks
+[    92] SUMMARY   scenario=overload created=45 received=29
+[    92] RETRY_SUM initial_full=18 pending=0 attempts=44 recovered=2 exhausted=14 overflow=2
+[    92] CHECK     Every message accounted for: PASS
+[    92] CHECK     Queue counts consistent: PASS
+[    92] CHECK     Original ID, sequence, timestamp and ciphertext preserved; no duplicate RX: PASS
+[    92] CHECK     Decrypted payload matches original: PASS
+[    92] CHECK     Emergency Sender priority highest among Senders: PASS
+[    92] CHECK     Retry results match the scenario: PASS
+[    92] CHECK     Emergency loss is zero: PASS
+[    92] CHECK     No log lines lost: PASS
+[    92] END       RESULT: PASS
