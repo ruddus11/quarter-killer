@@ -141,3 +141,17 @@ Evidence is in `evidence/` (`unit_tests.txt`, `<scenario>.txt`, `<scenario>.png`
 original author's macOS/clang run was not repeated here.
 
 The original FreeRTOS license is in `FreeRTOS-Kernel/LICENSE.md`.
+
+## Credits
+
+Team Quarter Killer, Operating Systems PBL (Task 1, OrbitLink spacecraft communication system). Names and roles as written in the team's own documents (proposal, speech notes, revised-deadlines plan); spellings differ slightly between those documents.
+
+| Member | Role |
+| --- | --- |
+| Emu | Team leader; presentation preparation |
+| Ramita | Presentation preparation |
+| Sushant | Sender and Receiver tasks, message types, XOR step, Logger (original code in `contributions/sushant/`) |
+| Cho (Choo Gyeong-yeon, repo owner) | Queue & Priority: priority queues, priority-aware dequeue, Retry task with backoff, full-queue callback, final checks |
+| Wonseok | Coding; the task plan assigned him the integration of the members' work |
+
+The final integrated version in this repository was assembled and verified from these parts. Each member's contribution is described in the project documents; the git history of this repository was written by Cho only.
