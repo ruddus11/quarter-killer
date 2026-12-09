@@ -3,3 +3,16 @@ build/
 .DS_Store
 node_modules/
 _to_delete/
+
+# local AI tool config
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.gemini/
+.superpowers/
+.cursorrules
+.windsurfrules
+copilot-instructions.md
